@@ -1,41 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products</title>
+<title>Products</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#f4f6f8;
+}
+
+header{
+background:#2e7d32;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.grid{
+width:90%;
+max-width:1200px;
+margin:40px auto;
+
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+button{
+margin-top:15px;
+padding:10px 20px;
+background:#2e7d32;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+</style>
+
 </head>
+
 <body>
 
-    <h1>Products</h1>
+<header>
+<h1>Our Products</h1>
+</header>
 
-    <div>
-        <img src="https://via.placeholder.com/250x180" alt="Laptop">
-        <h3>Laptop</h3>
-        <p>Price: ₹50,000</p>
-        <button>Add to Cart</button>
-    </div>
+<div class="grid">
 
-    <div>
-        <img src="https://via.placeholder.com/250x180" alt="Mouse">
-        <h3>Mouse</h3>
-        <p>Price: ₹500</p>
-        <button>Add to Cart</button>
-    </div>
+<div class="card">
+<h2> Apples</h2>
+<p>Fresh Farm Apples</p>
+<h3>₹120/kg</h3>
+<button>Add To Cart</button>
+</div>
 
-    <div>
-        <img src="https://via.placeholder.com/250x180" alt="Keyboard">
-        <h3>Keyboard</h3>
-        <p>Price: ₹1,000</p>
-        <button>Add to Cart</button>
-    </div>
+<div class="card">
+<h2>拏 Milk</h2>
+<p>Pure Dairy Milk</p>
+<h3>₹60/litre</h3>
+<button>Add To Cart</button>
+</div>
 
-    <div>
-        <img src="https://via.placeholder.com/250x180" alt="Headphones">
-        <h3>Headphones</h3>
-        <p>Price: ₹2,000</p>
-        <button>Add to Cart</button>
-    </div>
+<div class="card">
+<h2>凌 Carrots</h2>
+<p>Organic Carrots</p>
+<h3>₹40/kg</h3>
+<button>Add To Cart</button>
+</div>
+
+<div class="card">
+<h2> Bananas</h2>
+<p>Fresh Bananas</p>
+<h3>₹50/dozen</h3>
+<button>Add To Cart</button>
+</div>
+
+</div>
 
 </body>
 </html>
