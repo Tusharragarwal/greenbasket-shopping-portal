@@ -1,104 +1,303 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GreenBasket</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenBasket - Online Grocery Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Header */
+.header{
+    background:#2e7d32;
+    color:white;
+    padding:20px 0;
+}
+
+.header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    color:#c8e6c9;
+}
+
+.btn{
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    background:white;
+    color:#2e7d32;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(135deg,#4caf50,#2e7d32);
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    margin-bottom:25px;
+}
+
+/* Sections */
+section{
+    padding:70px 0;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2e7d32;
+}
+
+/* Product Grid */
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    margin-bottom:10px;
+}
+
+.card span{
+    color:#2e7d32;
+    font-weight:bold;
+}
+
+/* Features */
+.features{
+    background:#edf7ed;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* About */
+.about{
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+/* Footer */
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .header .container{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .hero h2{
+        font-size:2rem;
+    }
+}
+</style>
+
 </head>
+
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <h1 class="logo">GreenBasket</h1>
+<header class="header">
+    <div class="container">
+        <h1 class="logo">塞 GreenBasket</h1>
 
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-            <button>Login</button>
+        <button class="btn">Login</button>
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <div class="container">
+        <h2>Fresh Groceries Delivered To Your Doorstep</h2>
+        <p>
+            Shop fresh fruits, vegetables, dairy products,
+            and daily essentials at affordable prices.
+        </p>
+        <button class="btn">Shop Now</button>
+    </div>
+</section>
+
+<section id="products">
+    <div class="container">
+        <h2>Featured Products</h2>
+
+        <div class="product-grid">
+
+            <div class="card">
+                <h3> Apples</h3>
+                <p>Fresh farm apples</p>
+                <span>₹120/kg</span>
+            </div>
+
+            <div class="card">
+                <h3>拏 Milk</h3>
+                <p>Pure dairy milk</p>
+                <span>₹60/litre</span>
+            </div>
+
+            <div class="card">
+                <h3>凌 Carrots</h3>
+                <p>Organic carrots</p>
+                <span>₹40/kg</span>
+            </div>
+
+            <div class="card">
+                <h3> Bananas</h3>
+                <p>Fresh bananas</p>
+                <span>₹50/dozen</span>
+            </div>
+
         </div>
-    </header>
+    </div>
+</section>
 
-    <!-- Hero -->
-    <section id="home">
-        <div class="container">
-            <h2>Fresh Groceries Delivered To Your Doorstep</h2>
-            <p>
-                Shop fresh fruits, vegetables and daily essentials
-                with fast delivery.
-            </p>
-            <button>Shop Now</button>
-        </div>
-    </section>
+<section id="features" class="features">
+    <div class="container">
+        <h2>Why Choose Us?</h2>
 
-    <!-- Products -->
-    <section id="products">
-        <div class="container">
-            <h2>Featured Products</h2>
+        <div class="feature-grid">
+            <div class="card">
+                <h3> Fast Delivery</h3>
+                <p>Quick and reliable delivery.</p>
+            </div>
 
-            <div class="products-grid">
+            <div class="card">
+                <h3> Fresh Products</h3>
+                <p>Directly sourced from farms.</p>
+            </div>
 
-                <div class="card">
-                    <h3> Apples</h3>
-                    <p>Fresh farm apples</p>
-                    <h4>₹120/kg</h4>
-                </div>
-
-                <div class="card">
-                    <h3>拏 Milk</h3>
-                    <p>Pure dairy milk</p>
-                    <h4>₹60/litre</h4>
-                </div>
-
-                <div class="card">
-                    <h3>凌 Carrots</h3>
-                    <p>Organic carrots</p>
-                    <h4>₹40/kg</h4>
-                </div>
-
-                <div class="card">
-                    <h3> Bananas</h3>
-                    <p>Fresh bananas</p>
-                    <h4>₹50/dozen</h4>
-                </div>
-
+            <div class="card">
+                <h3> Best Prices</h3>
+                <p>Affordable pricing for everyone.</p>
             </div>
         </div>
-    </section>
 
-    <!-- About -->
-    <section id="about">
-        <div class="container">
-            <h2>About Us</h2>
-            <p>
-                GreenBasket provides fresh grocery items
-                at affordable prices with quick delivery.
-            </p>
-        </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Contact -->
-    <section id="contact">
-        <div class="container">
-            <h2>Contact Us</h2>
-            <p>Email: support@greenbasket.com</p>
-            <p>Phone: +91 9876543210</p>
-        </div>
-    </section>
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>
+            GreenBasket is an online grocery platform that delivers
+            fresh products and household essentials to customers
+            quickly and conveniently.
+        </p>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>© 2026 GreenBasket. All Rights Reserved.</p>
-        </div>
-    </footer>
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>Email: support@greenbasket.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: Noida, Uttar Pradesh</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GreenBasket. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
