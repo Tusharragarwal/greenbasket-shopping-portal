@@ -3,155 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GreenBasket | Fresh Groceries Online</title>
-
+    <title>GreenBasket - Online Grocery Store</title>
     <link rel="stylesheet" href="style.css">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
     <!-- Header -->
-    <header>
-        <div class="logo">
-            <h1>塞 GreenBasket</h1>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">塞 GreenBasket</h1>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="btn">Login</button>
         </div>
-
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-
-        <button class="login-btn">Login</button>
     </header>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h2>Fresh Groceries Delivered To Your Doorstep</h2>
+        <div class="container">
+            <h2>Fresh Groceries Delivered to Your Doorstep</h2>
+
             <p>
-                Get fresh fruits, vegetables, dairy products, and daily
-                essentials at affordable prices.
+                Shop from a wide range of fresh fruits,
+                vegetables, dairy products, and daily essentials
+                at affordable prices.
             </p>
 
-            <button class="shop-btn">
+            <a href="#products" class="btn">
                 Shop Now
-            </button>
+            </a>
         </div>
     </section>
 
     <!-- Products Section -->
-    <section id="products">
-        <h2 class="section-title">Featured Products</h2>
+    <section id="products" class="products">
+        <div class="container">
 
-        <div class="product-container">
+            <h2>Featured Products</h2>
 
-            <div class="product-card">
-                <h3> Fresh Apples</h3>
-                <p>Premium quality apples directly from farms.</p>
-                <span>₹120/kg</span>
+            <div class="product-grid">
+
+                <div class="card">
+                    <h3> Apples</h3>
+                    <p>Fresh and juicy apples directly from farms.</p>
+                    <span>₹120/kg</span>
+                </div>
+
+                <div class="card">
+                    <h3>拏 Milk</h3>
+                    <p>Pure and healthy dairy products.</p>
+                    <span>₹60/litre</span>
+                </div>
+
+                <div class="card">
+                    <h3>凌 Carrots</h3>
+                    <p>Organic vegetables rich in nutrients.</p>
+                    <span>₹40/kg</span>
+                </div>
+
+                <div class="card">
+                    <h3> Bananas</h3>
+                    <p>Farm-fresh bananas with natural sweetness.</p>
+                    <span>₹50/dozen</span>
+                </div>
+
             </div>
-
-            <div class="product-card">
-                <h3>拏 Dairy Milk</h3>
-                <p>100% pure and fresh dairy products.</p>
-                <span>₹60/litre</span>
-            </div>
-
-            <div class="product-card">
-                <h3>凌 Organic Carrots</h3>
-                <p>Healthy and nutrient-rich vegetables.</p>
-                <span>₹40/kg</span>
-            </div>
-
-            <div class="product-card">
-                <h3> Bananas</h3>
-                <p>Fresh bananas with natural sweetness.</p>
-                <span>₹50/dozen</span>
-            </div>
-
         </div>
     </section>
 
     <!-- Features -->
-    <section id="features">
+    <section id="features" class="features">
+        <div class="container">
 
-        <h2 class="section-title">Why Choose Us?</h2>
+            <h2>Why Choose GreenBasket?</h2>
 
-        <div class="feature-container">
+            <div class="feature-grid">
 
-            <div class="feature-box">
-                <i class="fas fa-truck-fast"></i>
-                <h3>Fast Delivery</h3>
-                <p>Quick doorstep delivery across your city.</p>
-            </div>
+                <div class="card">
+                    <h3> Fast Delivery</h3>
+                    <p>Same-day delivery for selected locations.</p>
+                </div>
 
-            <div class="feature-box">
-                <i class="fas fa-leaf"></i>
-                <h3>Fresh Products</h3>
-                <p>Directly sourced from trusted farms.</p>
-            </div>
+                <div class="card">
+                    <h3> Fresh Products</h3>
+                    <p>Direct sourcing from trusted farmers.</p>
+                </div>
 
-            <div class="feature-box">
-                <i class="fas fa-wallet"></i>
-                <h3>Affordable Prices</h3>
-                <p>Quality products at the best market rates.</p>
+                <div class="card">
+                    <h3> Affordable Prices</h3>
+                    <p>Best quality products at competitive prices.</p>
+                </div>
+
             </div>
 
         </div>
-
     </section>
 
     <!-- About -->
-    <section id="about">
+    <section id="about" class="about">
+        <div class="container">
 
-        <h2 class="section-title">About GreenBasket</h2>
+            <h2>About Us</h2>
 
-        <p class="about-text">
-            GreenBasket is an online grocery platform designed to make
-            grocery shopping simple, convenient, and affordable.
-            We provide fresh fruits, vegetables, dairy products,
-            and household essentials directly to customers.
-        </p>
+            <p>
+                GreenBasket is an online grocery platform designed
+                to simplify grocery shopping. We provide fresh,
+                high-quality products and reliable delivery services
+                to customers across the city.
+            </p>
 
+        </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact">
+    <section id="contact" class="contact">
+        <div class="container">
 
-        <h2 class="section-title">Contact Us</h2>
+            <h2>Contact Us</h2>
 
-        <div class="contact-info">
-            <p>
-                <i class="fas fa-envelope"></i>
-                support@greenbasket.com
-            </p>
+            <p>Email: support@greenbasket.com</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Location: Noida, Uttar Pradesh</p>
 
-            <p>
-                <i class="fas fa-phone"></i>
-                +91 9876543210
-            </p>
-
-            <p>
-                <i class="fas fa-location-dot"></i>
-                Noida, Uttar Pradesh, India
-            </p>
         </div>
-
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>
-            © 2026 GreenBasket. All Rights Reserved.
-        </p>
+        <div class="container">
+            <p>&copy; 2026 GreenBasket. All Rights Reserved.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
